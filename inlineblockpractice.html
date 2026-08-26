@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<style>
+    body{ 
+        display: flex;
+        align-items: center;
+        justify-content: center ;
+        min-height: 100vh;
+    }
+div{
+    display: inline-block;
+}
+.conversation{
+    width: auto;
+    height:auto;
+    border-radius: 20px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.8);
+    vertical-align: middle;
+    padding: 5px;
+    display: flex;
+    position: relative;
+
+}
+.profile-picture{
+    height: 30px;
+    width : 30px ;
+    border-radius: 25px ;
+    object-fit: cover;
+    vertical-align: middle;
+}
+.conversation-bar {
+border: none;
+font-family: Roboto, Arial;
+font-weight: bold;
+color: grey;
+font-size: 1rem;
+vertical-align: middle;
+}
+
+.tweet-button{
+    border: none;
+    color: white;
+    background-color: rgb(10, 97, 141);
+    padding:10px;
+    font-family: Roboto, Arial;
+    font-weight: bold;
+    border-radius: 20px;
+    vertical-align: center;
+    transform: rotate(0deg) translate(0px,0px);
+    transition: background-color 2s, transform 2s cubic-bezier(0.2 0.2 0.8 0.2 ) , color 1s blue ;
+    transform-origin: 50% 50%;
+
+}
+.tweet-button:hover{
+background-color: lightblue;
+transform: rotate(360deg) translate(0px, 0px );
+cursor: pointer;
+color: blue;
+
+}
+</style>
+</head>
+<body>
+    <div class="conversation">
+      <div> <img src="booking design contd..jpg" class="profile-picture"></div> 
+        <Input  class="conversation-bar" type="text " placeholder="What's happening">
+            <button class="tweet-button">Tweet</button>
+    </div>
+   
+</body>
+</html>

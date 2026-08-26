@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+    margin: 0;
+    min-height: 100vh; /* Takes up 100% of the viewport height */
+    display: flex;
+    justify-content: center; /* Centers horizontally (Left to Right) */
+    align-items: center;    /* Centers vertically (Top to Bottom) */
+    background-color: #f4efe6; /* Optional soft background color */
+}
+
+        .card-container{
+            position: relative;
+            object-position: center;
+            align-items: center;
+
+        }
+    .card{
+position: absolute;
+width: 300px;
+height: 300px;
+border-radius: 50px;
+box-shadow: 10px 10px 10px ;
+transform-origin: 50% 100%;
+transition: transform 4s cubic-bezier(0.2, 0.8, 0.1, 0.1) , box shadow 4s;}
+.card-welcome {
+    background: linear-gradient(90deg, red 50%,orange 100%);
+    transform: rotate(10deg) translate(10px ,15px);
+    z-index:1
+}
+.card-receipt {
+    background: linear-gradient(90deg, red 50%,orange 100%);
+    transform: rotate(-20deg) translate(-10px, -15px);
+    z-index:2
+}
+.card-container:hover .card-welcome{
+transform: rotate(25deg) translate(20px ,30px );
+}
+
+.card-container:hover .card-receipt{
+    transform: rotate(-25deg) translate(-20px, -30px );
+}
+    </style>
+</head>
+<body>
+    <div class="card-container ">
+        <div class=" card card-welcome"></div>
+        <div class="card card-receipt"></div>
+    </div>
+</body>
+</html>

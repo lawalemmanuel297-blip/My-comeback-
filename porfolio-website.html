@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Hedvig+Letters+Serif:opsz@12..24&display=swap" rel="stylesheet">
+    <style>
+
+        body{
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url(WALLPAPERS/✶\ Wallpaper\ One\ piece.jpeg);
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+            max-width: 100%;
+            margin: 0px;
+            padding: 0px;
+            overflow-x: hidden;
+
+        }
+ 
+    .introduction-container{
+        cursor: pointer;
+        padding : 50px 50px 50px 50px;
+        box-sizing: border-box;
+    }
+    .intro-text{
+         margin:0px 0px 0px 0px ;
+         margin-bottom: 50px ;
+        transform-origin: center ;
+        transform: translate(0px,500px );
+        transition: transform 0.3s cubic-bezier(0.2,0.1,0.2,0.2);
+        display: inline-block;
+    }
+    .hello-world-container {
+        display: inline-block;
+    }
+    .hello-world{
+        font-family: bebas Neue;
+        color:  yellow;
+        font-weight: bold;
+        font-size: 6rem;
+        z-index: 1;
+        border-right: 10px solid white ;
+        border-color: white;
+        animation: cursor 0.8s infinite step-end ,
+                    typing 2s steps(16) infinite alternate   ;
+        white-space: nowrap;
+        overflow: hidden;
+        width: 100%;
+        margin: 0px 0px 0px 0px ;
+
+
+    }
+    @keyframes cursor {
+        50% { border-color: transparent;}
+    }
+    @keyframes typing{
+        from{ width: 0;}
+        to{ width: 100%;}
+        
+    }
+    .lawal{
+        transition: 1.0s;
+        font-family: Hedvig letters serif  ;
+        font-weight: bold ;
+        color: Orange ;
+        font-size: 3rem;
+        z-index: 2;
+        display: block;
+    }
+    .introduction-container:hover .intro-text{
+  transform: translate(0px,0px);
+    }
+     .body-content{
+         display: flex ;
+         flex-direction: row;
+         width: 1fr 1fr ;
+         background-color: rgba(0, 0, 0, 0.2);
+         border-radius: 30px;
+         padding: 20px;
+         gap: 80px;
+     }
+    .body-text{
+        font-family: helvetica;
+        font-size: 2rem ;
+        line-height: 40px ;
+        background: linear-gradient( 135 deg , blue 50%, purple 100%);
+        color: rgba(231, 224, 20, 0.45);
+
+    }
+       .card-container{
+            position: relative;
+            height: 480px;
+            width: 400px;
+           margin-left: 50px ;
+          flex-shrink: 0;
+        }
+
+        .card{
+        position: absolute;
+        height: 480px;
+        width: 400px;
+        border-radius: 40px;
+        transform-origin: 50% 100%;
+        box-shadow: 16px 16px 16px rgba(0, 0, 0, 0.16);
+        transition: transform 0.4s cubic-bezier(0.2,0.8,0.2,0.1) , box-shadow 0.4s ease ,z-index 2s ;
+    }
+    .card-welcome{
+            background: linear-gradient( 135deg, red 50%, orange 100%);
+            transform: rotate(-15deg) translate(-10px, -15px);
+            z-index: 2;
+            object-fit: cover;
+            object-position: center;
+        }
+    .card img { 
+        height: 100%;
+        width: 100%;
+        object-fit: cover ;
+        border-radius: 40px;
+    }
+    .card-receipt{
+            background: linear-gradient( 135deg, blue 50%, purple 100%);
+            transform: rotate(15deg) translate(10px,15px);
+            z-index: 1;
+        }
+    .card-container:hover .card-welcome{
+    transform:rotate(-30deg) translate(-20px ,-30px ) ;
+    box-shadow: none;
+    }
+    .card-container:hover .card-receipt{
+transform:rotate(30deg) translate(20px, 30px ) ;
+box-shadow: none;
+        }
+    </style>
+    </style>
+</head>
+<body>
+
+<div class="introduction-container">
+<div class="hello-world-container"><p class="hello-world">Hello World.......  </p> </div> 
+<p class="intro-text lawal"> I'm Emmanuel</p> 
+<div class= " body-content" >
+<div class="info-container">
+        <p class="body-text"> <span style="font-family: helvetica ;font-size: 3rem; display: block; color: rgba(255,255,240, 0.45);"><u>WHO AM I ?</u></span>i'm a frontend website deisgner and developer who writes intuitive
+            <br> code with the help of Html and CSS. I've been coding for a while now and have been able 
+            to master to an extent <span style="font-family: cursive;color: bisque;">What Makes a Good Website</span></p>
+    </div>
+ <div class="card-container">
+        <div class="card card-welcome"><img src="WALLPAPERS/me.jpg"></div>
+         <div class="card card-receipt"><img src="WALLPAPERS/me 3.jpg"></div>
+</div>
+</div>
+</div>
+</body>
+</html>
